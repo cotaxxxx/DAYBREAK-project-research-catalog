@@ -1,0 +1,110 @@
+# DAYBREAK project — Research Catalog
+
+**DAYBREAK project** is the name of the mathematical research of Katsushi Furuta. This is a thin index of its published records: titles, dates, DOIs, evidence status, and where the source records live. It contains no papers, proofs or data, and makes no claims of its own. If this index and a published record disagree, the published record is correct.
+
+**DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
+
+- Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
+- Last updated / 最終更新：2026-12-27 · 33 records
+- Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
+- Dates are those shown on Zenodo / 日付は Zenodo の表示
+
+## Read this first / 最初に読むところ
+
+| Question | Go to |
+|---|---|
+| What is GeoEnclosure? / GeoEnclosure とは | Methodology note, [10.5281/zenodo.24421364](https://doi.org/10.5281/zenodo.24421364) |
+| I want to use the software / ソフトを使う | GeoEnclosure software **1.1**, [10.5281/zenodo.25619928](https://doi.org/10.5281/zenodo.25619928) |
+| Overview up to Experiment 5-2 / 5-2 までの総覧 | GeoEnclosure 1.0 Compendium, [10.5281/zenodo.25378300](https://doi.org/10.5281/zenodo.25378300) |
+| The mathematical papers / 数学の論文 | Papers I and II below |
+
+## Evidence status / 証拠の格
+
+None of these records has been peer reviewed. / どの記録も査読を受けていません。
+
+| Status | Meaning |
+|---|---|
+| **Computer-assisted proof** | Written as a proof that uses computation. Scope and assumptions are those stated in the paper. / 計算を使う証明として書いたもの。範囲と前提は論文に書いたとおり |
+| **DIAGNOSTIC_ONLY** | A diagnosis by interval arithmetic. The computation is not claimed as a mathematical proof. / 区間演算による診断。計算の結果を数学の証明とは主張しない |
+
+## Papers / 論文
+
+| No. | Title / 内容 | Status | Date | DOI |
+|---|---|---|---|---|
+| I | **Saddle pairs, a saddle circle, and nothing else: stationary points of an angle energy across all spheroid shapes**<br>回転楕円体の全体で、角度エネルギーの内部の停留点を分類する | Computer-assisted proof. The full-family classification is **conditional on six explicit finite computational assertions (C1–C6)** / 全族の分類は六つの計算の主張を条件とする | 2026-11-24 | [10.5281/zenodo.24495446](https://doi.org/10.5281/zenodo.24495446) |
+| II | **A Map of the Angle Energy on Triaxial Ellipsoids: Four Threshold Curves of Stationary Points, with Reproduction Code and an Interactive Viewer**<br>三軸楕円体の形の地図の上で、停留点が出入りする四本の曲線を決める | Computer-assisted proof, on the rectangle of shapes stated in the paper. **The number of stationary points in each region is not determined** / 各領域の停留点の数は決めていない | 2026-11-27 | [10.5281/zenodo.24581453](https://doi.org/10.5281/zenodo.24581453) |
+
+## GeoEnclosure: methodology and software / 方法論とソフト
+
+| Title / 内容 | Kind | Date | DOI |
+|---|---|---|---|
+| **GeoEnclosure: A Methodology of Interval Enclosure and Sign Determination Based on Problem Structure** (Version 1.0)<br>方法の定義と原則 | Research note | 2026-11-22 | [10.5281/zenodo.24421364](https://doi.org/10.5281/zenodo.24421364) |
+| **GeoEnclosure 1.0 Compendium: Decide What to Measure, Enclose the Values, Read the Signs — A Research Note, Five Worked Examples, Five Series of Experiments, Two Research Papers and a Software Package**<br>5-2 までの総覧と、ソフト 1.0（部品 0.3.2）。公開記録への訂正と補足は §6 | Compendium and software 1.0 | 2026-12-18 | [10.5281/zenodo.25378300](https://doi.org/10.5281/zenodo.25378300) |
+| **GeoEnclosure software 1.1: A Python Package for Interval Enclosure, Sign Reading and Verifiable Ledgers** (Version 1.1)<br>**現行のソフト。** 手引き、プロンプト集、仕様書つき | Software (current) | 2026-12-25 | [10.5281/zenodo.25619928](https://doi.org/10.5281/zenodo.25619928) |
+
+## Worked examples / 実例（DIAGNOSTIC_ONLY）
+
+Known problems, used to compare a naive interval computation with the GeoEnclosure version. / 答えが分かっている問題で、素朴な区間計算と比べたもの。
+
+| No. | Title / 内容 | Date | DOI |
+|---|---|---|---|
+| 1 | **GeoEnclosure Worked Example 1: 10 Slabs Undecided after 470 Seconds, All 13 Slabs Covered in 0.08 Seconds — The Lagrange Points as a Test Case**<br>ラグランジュ点。零はちょうど 5 つ。定理は紙の上で閉じる | 2026-12-09 | [10.5281/zenodo.25006930](https://doi.org/10.5281/zenodo.25006930) |
+| 2 | **GeoEnclosure Worked Example 2: Lost the First Round, Won the Rematch — The Roche Limit with Interval Arithmetic**<br>ロッシュ限界。古典の値を区間で囲む。一回目は負け、測り方を直して勝った | 2026-12-10 | [10.5281/zenodo.25021789](https://doi.org/10.5281/zenodo.25021789) |
+| 3 | **GeoEnclosure Worked Example 3: The Side That Removed the Centre from the Equation Won — Counting the Images of a Gravitational Lens with Interval Arithmetic**<br>重力レンズの像の数。表は紙の上で証明できる | 2026-12-10 | [10.5281/zenodo.25046672](https://doi.org/10.5281/zenodo.25046672) |
+| 4 | **GeoEnclosure Worked Example 4: Only One Side Reached the Ends — The Order in Which the Roche Lobes Open, with Interval Arithmetic**<br>ロッシュ・ローブが開く順番。順番は紙の上で証明できる | 2026-12-10 | [10.5281/zenodo.25047991](https://doi.org/10.5281/zenodo.25047991) |
+| 5 | **GeoEnclosure Worked Example 5: Two Outside, but One on a Single Line — Turning Points of Light around the Shadow of a Kerr Black Hole, with Interval Arithmetic**<br>カー・ブラックホールの影と光の折り返し点。表は紙の上で証明できる | 2026-12-10 | [10.5281/zenodo.25049180](https://doi.org/10.5281/zenodo.25049180) |
+
+## Experimental mathematics / 実験数学（DIAGNOSTIC_ONLY）
+
+Series: 1 coorbital satellites · 2 structural mechanics · 3 chemical engineering · 4 molecular shape and quantum problems · 5 the classical side of quantum chaos · 6 candidate theories of quantum gravity · 7 widths of stability.
+系列：1 共軌道衛星、2 構造力学、3 化学工学、4 分子の形と量子の問題、5 量子カオスの古典の側、6 量子重力の候補の理論、7 安定の幅。
+
+| No. | Title / 内容 | Date | DOI |
+|---|---|---|---|
+| 1-1 | **GeoEnclosure Experiment 1: The Equilibria of Six Satellites Ran Out at Three (Conditionally) — Equal-Mass Coorbital Satellites, an Answer Check at N = 4 and an Interval-Arithmetic Diagnosis at N = 6**<br>等質量の共軌道衛星。N=4 で答え合わせ、N=6 は 3 類（条件つき、問題提起）。公開時の題は Experiment 1。修正項目は 1-5 §11 | 2026-12-11 | [10.5281/zenodo.25084628](https://doi.org/10.5281/zenodo.25084628) |
+| 1-2 | **GeoEnclosure Experiment 1-2: Do the Equilibria of Seven Satellites Run Out at Five? — Two Interval-Arithmetic Diagnoses Agree on 5 Classes, and the Naive Count Did Not Finish**<br>同じ模型の N=7。5 類（条件つき、問題提起）。修正項目は 1-5 §11 | 2026-12-12 | [10.5281/zenodo.25110440](https://doi.org/10.5281/zenodo.25110440) |
+| 1-3 | **GeoEnclosure Experiment 1-3: How Many Equilibria of Eight Satellites Are Found Without Being Given Candidates? — Three Interval-Arithmetic Searches Reach 3 Classes Without Candidates, and the Naive Count Could Not Certify the Regular Octagon**<br>N=8。候補を渡さずに 3 類 | 2026-12-12 | [10.5281/zenodo.25113435](https://doi.org/10.5281/zenodo.25113435) |
+| 1-4 | **GeoEnclosure Experiment 1-4: How Far Does the Tool Reach for Nine Satellites When the Support of Reflection Symmetry Runs Out? — The GeoEnclosure Version Restricted to Reflection-Symmetric Solutions and the Unrestricted Check Both Reach the Single Class of the Regular Nonagon, While the Naive Count and Memory Hit Walls**<br>N=9。鏡映対称の支えが切れる所。正九角形の 1 類 | 2026-12-12 | [10.5281/zenodo.25114965](https://doi.org/10.5281/zenodo.25114965) |
+| 1-5 | **GeoEnclosure Experiment 1-5: A Review of the Coorbital Satellite Problem with GeoEnclosure — Two Versions Differing Only in the Setup, a Check Bundle by a Different Maker, and an Audit, for N = 4, 6, 7, 8, 9**<br>系列 1 の総評。1-1 と 1-2 の修正項目を含む | 2026-12-12 | [10.5281/zenodo.25119593](https://doi.org/10.5281/zenodo.25119593) |
+| 2-1 | **GeoEnclosure Experiment 2-1: Two Bars in a Shallow Arch and a Gravitational Lens Made of Two Galaxies Obey Equations of the Same Form — Equilibrium Counts per Load Cell by Interval Arithmetic; Revising the Shared Search and Certification Rules Cut the Undecided Cells to About One Fifth**<br>浅い二本棒トラスのつり合いの数。未決を約 5 分の 1 に減らした | 2026-12-13 | [10.5281/zenodo.25141560](https://doi.org/10.5281/zenodo.25141560) |
+| 2-2 | **GeoEnclosure Experiment 2-2: The Shallow Two-Bar Truss — Changing What Is Measured, the Run over All Cells Finished in About Three Minutes; the Two Methods Agree Wherever Both Give a Count**<br>同じトラス。測るものを変えて全区画を約 3 分で | 2026-12-13 | [10.5281/zenodo.25152915](https://doi.org/10.5281/zenodo.25152915) |
+| 3-1 | **GeoEnclosure Experiment 3-1: Steady States of a Cooled Stirred-Tank Reactor — Two Independent Bundles Draw the Same Map, Including a Band with Five States**<br>冷やした撹拌槽の定常状態の数。5 個の帯を含む地図 | 2026-12-14 | [10.5281/zenodo.25185387](https://doi.org/10.5281/zenodo.25185387) |
+| 4-1 | **GeoEnclosure Experiment 4-1: A Conformation Map of a Chain with Two Torsion Angles — Coupling Creates Bands with Five and Seven Minima, and the Two Bundles Agree on Every Cell That Both Count**<br>二つのねじれ角を持つ鎖の形の地図 | 2026-12-14 | [10.5281/zenodo.25210756](https://doi.org/10.5281/zenodo.25210756) |
+| 4-2 | **GeoEnclosure Experiment 4-2: An Entanglement Map of Two Qubits with Coloured Noise — Two Independent Bundles Agree on All 8,192 Cells, Undecided Ones Included, and Match the Boundary Formulas of Both Models**<br>色つき雑音を混ぜた二量子ビットのもつれの地図 | 2026-12-15 | [10.5281/zenodo.25231482](https://doi.org/10.5281/zenodo.25231482) |
+| 4-3 | **GeoEnclosure Experiment 4-3: The Number of Bound States of a Stepped Quantum Well over a Whole Parameter Plane — Two Independent Bundles Agree on Every Cell That Both Count, and the Primary Bundle Reproduces the Sealed Closed Form on Every Cell and Matches a Count Formula for the Main Model Found after the Runs**<br>段のある量子井戸の束縛状態の数 | 2026-12-16 | [10.5281/zenodo.25281607](https://doi.org/10.5281/zenodo.25281607) |
+| 5-1 | **GeoEnclosure Experiment 5-1: Bouncing-Ball Orbits of a Convex Billiard over a Whole Parameter Plane — Two Independent Bundles Agree on Every Cell That Both Count, and Neither Overclaims against the Sealed Closed Form**<br>凸なビリヤード台の往復軌道 | 2026-12-16 | [10.5281/zenodo.25285312](https://doi.org/10.5281/zenodo.25285312) |
+| 5-2 | **GeoEnclosure Experiment 5-2: Fixed Points and Period-2 Orbits of a Kicked Rotor with a Second Harmonic over the Parameter Square [0, 2]² — Two Independent Bundles Agree on Every Cell That Both Count, and the Primary Bundle Reproduces the Sealed Cell-by-Cell Answer for c = 0**<br>第二高調波つきの蹴られた回転子の固定点と周期 2 の軌道 | 2026-12-17 | [10.5281/zenodo.25306626](https://doi.org/10.5281/zenodo.25306626) |
+| 6-1 | **GeoEnclosure Experimental Mathematics 6-1: Horizons, Light Rings and Circular Orbits of a Quantum-Corrected Black Hole over the Parameter Plane (w, γ) ∈ [0, 8/5] × [0, 8] — Two Independent Bundles Agree on Every Cell Both Counted, and Neither Overclaims against the Sealed Answer for γ = 0**<br>量子補正ブラックホールの地平面・光の輪・円軌道の数 | 2026-12-19 | [10.5281/zenodo.25415507](https://doi.org/10.5281/zenodo.25415507) |
+| 6-2 | **GeoEnclosure Experimental Mathematics 6-2: Counting the Fixed Points of Asymptotically Safe Gravity Cell by Cell over the Matter Plane (N_S, N_D) ∈ [0, 64] × [0, 32] (N_V = 12) and Sorting Them by Critical-Exponent Type — Two Independent Bundles Agree in Every Cell Both Counted, and Neither Counted a Value Different from the Sealed Answer for the Perturbative Approximation**<br>漸近的安全な重力の固定点を、物質の数の平面で数える | 2026-12-19 | [10.5281/zenodo.25416800](https://doi.org/10.5281/zenodo.25416800) |
+| 6-3 | **GeoEnclosure Experimental Mathematics 6-3: Counting Horizons, Light Rings and Circular Orbits of Regular Black Holes (Charged Hayward and Bardeen) Cell by Cell with the Same Six Numbers as 6-1 — Two Independent Bundles Agree in Every Cell Both Counted, and Neither Counted a Value Different from the Sealed Answers for the Check Model and the Two Lines**<br>正則ブラックホール（荷電 Hayward と Bardeen） | 2026-12-20 | [10.5281/zenodo.25429411](https://doi.org/10.5281/zenodo.25429411) |
+| 6-4 | **GeoEnclosure Experimental Mathematics 6-4: Where Does a Black Hole Shadow Become Flat? — In the Counted Cells, No Flat Line Is Visible at 45°**<br>ブラックホールの影が平らになる所 | 2026-12-20 | [10.5281/zenodo.25435590](https://doi.org/10.5281/zenodo.25435590) |
+| 6-5 | **GeoEnclosure Experimental Mathematics 6-5: Horizons, Equatorial Light Rings and ISCO-Type Points of a Rotating Quantum-Corrected Model, Counted by Five Numbers in Each Cell of the Parameter Plane**<br>回転する量子補正模型の地平面・光の輪・ISCO 型の点 | 2026-12-20 | [10.5281/zenodo.25446954](https://doi.org/10.5281/zenodo.25446954) |
+| 6-6 | **GeoEnclosure Experimental Mathematics 6-6: In the Quantum-Corrected Model, Damping at the Outer Unstable Light Ring Is Slower than Schwarzschild over the Whole Parameter Domain — Signs of Oscillation, Damping and Their Ratio Examined on 4,096 Cells per Model, Then Proved after Unsealing**<br>光の輪の振動と減衰の符号。封を開けた後の証明を別に報告 | 2026-12-21 | [10.5281/zenodo.25486443](https://doi.org/10.5281/zenodo.25486443) |
+| 7-1 | **GeoEnclosure Experimental Mathematics 7-1: Deciding the Number of Bands of Stable Circular Orbits and Enclosing Their Widths in a Quantum-Corrected Model — 4,096 Cells per Model**<br>安定な円軌道の帯の数と幅。封を開けた後の厳密な解析を別に報告 | 2026-12-22 | [10.5281/zenodo.25523452](https://doi.org/10.5281/zenodo.25523452) |
+| 7-2 | **GeoEnclosure Experimental Mathematics 7-2: Counting the Bands of Stable Circular Orbits, Prograde and Retrograde, and Enclosing Their Widths in a Rotating Quantum-Corrected Model — 4,096 Cells per Model**<br>回転する場合の帯の数と幅。順行と逆行 | 2026-12-23 | [10.5281/zenodo.25559899](https://doi.org/10.5281/zenodo.25559899) |
+| 7-3 | **GeoEnclosure Experimental Mathematics 7-3: Counting the Pairs of Flux Values (n₁, g_eff) with a Positive-Energy Valley in an M-Theory de Sitter Model — 4,048 Pairs**<br>M 理論の de Sitter 模型で、正のエネルギーの谷を持つ流束の組を数える。模型は De Luca・Silverstein・Torroba のもの | 2026-12-24 | [10.5281/zenodo.25596484](https://doi.org/10.5281/zenodo.25596484) |
+| 7-4 | **GeoEnclosure Experimental Mathematics 7-4: How Close to Zero Can the Positive Energy Come in an M-Theory de Sitter Model? — An Additional Report to 7-3**<br>7-3 の追加報告。正のエネルギーはどこまで 0 に近づくか | 2026-12-24 | [10.5281/zenodo.25598704](https://doi.org/10.5281/zenodo.25598704) |
+
+## Repositories / リポジトリ
+
+| Repository | Role / 役目 |
+|---|---|
+| [GeoEnclosure](https://github.com/cotaxxxx/GeoEnclosure) | **Current.** Methodology, standard, audit reader, software source, worked examples / 方法論、基準、監査の道具、ソフト、実例 |
+| [experimental-mathematics-ai-collaboration](https://github.com/cotaxxxx/experimental-mathematics-ai-collaboration) | **Current.** Process records, including failures and corrections / 失敗と訂正を含む工程の記録 |
+| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Paper II) / 三軸楕円体（論文 II） |
+| [bg-spheroid-family](https://github.com/cotaxxxx/bg-spheroid-family) | Spheroids, assembly for Paper I / 回転楕円体（論文 I の組み立て） |
+| [bg-prolate-spheroid](https://github.com/cotaxxxx/bg-prolate-spheroid), [bg-oblate-spheroid](https://github.com/cotaxxxx/bg-oblate-spheroid) | Earlier research materials on the prolate and oblate cases / 長球と扁球の、それ以前の研究資料 |
+| [basepoint-geometry](https://github.com/cotaxxxx/basepoint-geometry) | Earlier framework and records of basepoint geometry / 基点幾何の枠組みと、それ以前の記録 |
+| [early-stage-research](https://github.com/cotaxxxx/early-stage-research) | Earlier independent notes / 初期の研究ノート |
+
+## How to cite / 引用
+
+Cite the DOI of the individual record, not this catalog. / この目録ではなく、それぞれの記録の DOI を引用してください。
+
+## Updating rule / 更新の決まり
+
+One row is added when a record is published on Zenodo, and "Last updated" and the count are changed. Work in progress is not listed. / Zenodo に公開したら一行足し、最終更新の日付と件数を直します。進行中の研究は載せません。
+
+## Use of AI / AI の利用
+
+This catalog was drafted by Claude (Anthropic) under the author's direction, from the author's publication records. How AI was used in each work is stated in that work. Decisions and responsibility rest with the author. / この目録は、著者の指示のもとで Claude（Anthropic）が公開の記録から起草しました。各研究での AI の利用は、それぞれの記録に書いてあります。採否の判断と責任は著者にあります。
