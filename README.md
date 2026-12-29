@@ -5,7 +5,7 @@
 **DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
 
 - Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
-- Last updated / 最終更新：2026-12-29 · 37 records
+- Last updated / 最終更新：2026-12-30 · 38 records
 - Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
 - Dates are those shown on Zenodo / 日付は Zenodo の表示
 
@@ -38,6 +38,7 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | IV | **What Stays and What Leaves: How Angle Energy Determines the Fate of Points in Triaxial Ellipsoids**<br>とどまるもの、出ていくもの。角度エネルギーが減る向きに動く点が、どこへ着くかを決める | Computer-assisted proof, on the same rectangle; it depends on Paper III. **Off the disk, which point arrives where is not determined** / 論文 III に依存する。円板の外の点の行き先の分け方は決めていない | 2026-12-29 | [10.5281/zenodo.25728481](https://doi.org/10.5281/zenodo.25728481) |
 | — | **The Sphere and Just One More: Spheroids Whose Centre Stays Stationary When the Density Is Tilted**<br>球と、もう一つだけ。密度を片寄せても中心が動かない回転楕円体は、球のほかに一つだけある | Count and borderline: proof by hand. Position of the second shape: computer-assisted / 個数と境目は手の証明、二つ目の形の位置は計算を使う証明 | 2026-12-29 | [10.5281/zenodo.25729859](https://doi.org/10.5281/zenodo.25729859) |
 | — | **The Ruler That Untangles: Measure the Angle by a Logarithm, and the Stationary Points of an Ellipsoid Can Be Counted by Hand**<br>ほどける物差し。角度を −log cos θ で測り、平面の楕円と三次元の楕円体のすべてで停留点を決める | Proof by hand, for all shapes. **It does not remove the assumptions C1–C6 of Paper I, which concern θ²** / すべての形について手の証明。θ² を扱う論文 I の前提 C1〜C6 は外れない | 2026-12-29 | [10.5281/zenodo.25734612](https://doi.org/10.5281/zenodo.25734612) |
+| — | **Two More Points Each Time, Still One Island: Stationary Points of Ellipsoids in Every Dimension, and the Shapes with the Most of Them**<br>二つずつ増えても、島は一つ。二次元以上のすべての次元の楕円体で停留点を決める。半軸の長さがすべて違うとき、最大で 2d − 1 個 | Proof by hand, for all ellipsoids in every dimension d ≥ 2, with −log cos θ. **Bodies other than ellipsoids are not treated** / d ≥ 2 のすべての次元の楕円体について手の証明。楕円体のほかの形は扱わない | 2026-12-30 | [10.5281/zenodo.25767533](https://doi.org/10.5281/zenodo.25767533) |
 
 ## GeoEnclosure: methodology and software / 方法論とソフト
 
@@ -96,7 +97,7 @@ Series: 1 coorbital satellites · 2 structural mechanics · 3 chemical engineeri
 |---|---|
 | [GeoEnclosure](https://github.com/cotaxxxx/GeoEnclosure) | **Current.** Methodology, standard, audit reader, software source, worked examples / 方法論、基準、監査の道具、ソフト、実例 |
 | [experimental-mathematics-ai-collaboration](https://github.com/cotaxxxx/experimental-mathematics-ai-collaboration) | **Current.** Process records, including failures and corrections / 失敗と訂正を含む工程の記録 |
-| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Papers II, III and IV) and the two unnumbered papers / 三軸楕円体（論文 II〜IV）と、番号のない二本の論文 |
+| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Papers II, III and IV) and the three unnumbered papers / 三軸楕円体（論文 II〜IV）と、番号のない三本の論文 |
 | [bg-spheroid-family](https://github.com/cotaxxxx/bg-spheroid-family) | Spheroids, assembly for Paper I / 回転楕円体（論文 I の組み立て） |
 | [bg-prolate-spheroid](https://github.com/cotaxxxx/bg-prolate-spheroid), [bg-oblate-spheroid](https://github.com/cotaxxxx/bg-oblate-spheroid) | Earlier research materials on the prolate and oblate cases / 長球と扁球の、それ以前の研究資料 |
 | [basepoint-geometry](https://github.com/cotaxxxx/basepoint-geometry) | Earlier framework and records of basepoint geometry / 基点幾何の枠組みと、それ以前の記録 |
