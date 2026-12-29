@@ -5,7 +5,7 @@
 **DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
 
 - Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
-- Last updated / 最終更新：2026-12-27 · 33 records
+- Last updated / 最終更新：2026-12-29 · 37 records
 - Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
 - Dates are those shown on Zenodo / 日付は Zenodo の表示
 
@@ -16,7 +16,7 @@
 | What is GeoEnclosure? / GeoEnclosure とは | Methodology note, [10.5281/zenodo.24421364](https://doi.org/10.5281/zenodo.24421364) |
 | I want to use the software / ソフトを使う | GeoEnclosure software **1.1**, [10.5281/zenodo.25619928](https://doi.org/10.5281/zenodo.25619928) |
 | Overview up to Experiment 5-2 / 5-2 までの総覧 | GeoEnclosure 1.0 Compendium, [10.5281/zenodo.25378300](https://doi.org/10.5281/zenodo.25378300) |
-| The mathematical papers / 数学の論文 | Papers I and II below |
+| The mathematical papers / 数学の論文 | The section Papers below / 下の「論文」の節 |
 
 ## Evidence status / 証拠の格
 
@@ -25,6 +25,7 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | Status | Meaning |
 |---|---|
 | **Computer-assisted proof** | Written as a proof that uses computation. Scope and assumptions are those stated in the paper. / 計算を使う証明として書いたもの。範囲と前提は論文に書いたとおり |
+| **Proof by hand** | Written as a proof without computer assistance. Computation is used only for figures and approximate values. / 計算機を使わない証明として書いたもの。計算は図と目安の値だけに使う |
 | **DIAGNOSTIC_ONLY** | A diagnosis by interval arithmetic. The computation is not claimed as a mathematical proof. / 区間演算による診断。計算の結果を数学の証明とは主張しない |
 
 ## Papers / 論文
@@ -32,7 +33,11 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | No. | Title / 内容 | Status | Date | DOI |
 |---|---|---|---|---|
 | I | **Saddle pairs, a saddle circle, and nothing else: stationary points of an angle energy across all spheroid shapes**<br>回転楕円体の全体で、角度エネルギーの内部の停留点を分類する | Computer-assisted proof. The full-family classification is **conditional on six explicit finite computational assertions (C1–C6)** / 全族の分類は六つの計算の主張を条件とする | 2026-11-24 | [10.5281/zenodo.24495446](https://doi.org/10.5281/zenodo.24495446) |
-| II | **A Map of the Angle Energy on Triaxial Ellipsoids: Four Threshold Curves of Stationary Points, with Reproduction Code and an Interactive Viewer**<br>三軸楕円体の形の地図の上で、停留点が出入りする四本の曲線を決める | Computer-assisted proof, on the rectangle of shapes stated in the paper. **The number of stationary points in each region is not determined** / 各領域の停留点の数は決めていない | 2026-11-27 | [10.5281/zenodo.24581453](https://doi.org/10.5281/zenodo.24581453) |
+| II | **A Map of the Angle Energy on Triaxial Ellipsoids: Four Threshold Curves of Stationary Points, with Reproduction Code and an Interactive Viewer**<br>三軸楕円体の形の地図の上で、停留点が出入りする四本の曲線を決める | Computer-assisted proof, on the rectangle of shapes stated in the paper. **The number of stationary points in each region is not determined in this paper** (see Paper III) / 各領域の停留点の数は、この論文では決めていない（論文 III で決めた） | 2026-11-27 | [10.5281/zenodo.24581453](https://doi.org/10.5281/zenodo.24581453) |
+| III | **One, Three, Five, and Nothing Outside: Stationary Points of an Angle Energy on Triaxial Ellipsoids**<br>1個、3個、5個、そして外にはなにもない。三軸楕円体の停留点の数を、内部の全体で決める | Computer-assisted proof, on the rectangle of shapes stated in the paper. **Nothing is said about shapes outside it** / 論文に書いた長方形の範囲の形だけを扱う | 2026-12-28 | [10.5281/zenodo.25695235](https://doi.org/10.5281/zenodo.25695235) |
+| IV | **What Stays and What Leaves: How Angle Energy Determines the Fate of Points in Triaxial Ellipsoids**<br>とどまるもの、出ていくもの。角度エネルギーが減る向きに動く点が、どこへ着くかを決める | Computer-assisted proof, on the same rectangle; it depends on Paper III. **Off the disk, which point arrives where is not determined** / 論文 III に依存する。円板の外の点の行き先の分け方は決めていない | 2026-12-29 | [10.5281/zenodo.25728481](https://doi.org/10.5281/zenodo.25728481) |
+| — | **The Sphere and Just One More: Spheroids Whose Centre Stays Stationary When the Density Is Tilted**<br>球と、もう一つだけ。密度を片寄せても中心が動かない回転楕円体は、球のほかに一つだけある | Count and borderline: proof by hand. Position of the second shape: computer-assisted / 個数と境目は手の証明、二つ目の形の位置は計算を使う証明 | 2026-12-29 | [10.5281/zenodo.25729859](https://doi.org/10.5281/zenodo.25729859) |
+| — | **The Ruler That Untangles: Measure the Angle by a Logarithm, and the Stationary Points of an Ellipsoid Can Be Counted by Hand**<br>ほどける物差し。角度を −log cos θ で測り、平面の楕円と三次元の楕円体のすべてで停留点を決める | Proof by hand, for all shapes. **It does not remove the assumptions C1–C6 of Paper I, which concern θ²** / すべての形について手の証明。θ² を扱う論文 I の前提 C1〜C6 は外れない | 2026-12-29 | [10.5281/zenodo.25734612](https://doi.org/10.5281/zenodo.25734612) |
 
 ## GeoEnclosure: methodology and software / 方法論とソフト
 
@@ -91,7 +96,7 @@ Series: 1 coorbital satellites · 2 structural mechanics · 3 chemical engineeri
 |---|---|
 | [GeoEnclosure](https://github.com/cotaxxxx/GeoEnclosure) | **Current.** Methodology, standard, audit reader, software source, worked examples / 方法論、基準、監査の道具、ソフト、実例 |
 | [experimental-mathematics-ai-collaboration](https://github.com/cotaxxxx/experimental-mathematics-ai-collaboration) | **Current.** Process records, including failures and corrections / 失敗と訂正を含む工程の記録 |
-| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Paper II) / 三軸楕円体（論文 II） |
+| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Papers II, III and IV) and the two unnumbered papers / 三軸楕円体（論文 II〜IV）と、番号のない二本の論文 |
 | [bg-spheroid-family](https://github.com/cotaxxxx/bg-spheroid-family) | Spheroids, assembly for Paper I / 回転楕円体（論文 I の組み立て） |
 | [bg-prolate-spheroid](https://github.com/cotaxxxx/bg-prolate-spheroid), [bg-oblate-spheroid](https://github.com/cotaxxxx/bg-oblate-spheroid) | Earlier research materials on the prolate and oblate cases / 長球と扁球の、それ以前の研究資料 |
 | [basepoint-geometry](https://github.com/cotaxxxx/basepoint-geometry) | Earlier framework and records of basepoint geometry / 基点幾何の枠組みと、それ以前の記録 |
