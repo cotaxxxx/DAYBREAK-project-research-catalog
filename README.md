@@ -5,7 +5,7 @@
 **DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
 
 - Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
-- Last updated / 最終更新：2026-12-30 · 39 records
+- Last updated / 最終更新：2026-12-30 · 40 records
 - Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
 - Dates are those shown on Zenodo / 日付は Zenodo の表示
 
@@ -40,6 +40,7 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | — | **The Ruler That Untangles: Measure the Angle by a Logarithm, and the Stationary Points of an Ellipsoid Can Be Counted by Hand**<br>ほどける物差し。角度を −log cos θ で測り、平面の楕円と三次元の楕円体のすべてで停留点を決める | Proof by hand, for all shapes. **It does not remove the assumptions C1–C6 of Paper I, which concern θ²** / すべての形について手の証明。θ² を扱う論文 I の前提 C1〜C6 は外れない | 2026-12-29 | [10.5281/zenodo.25734612](https://doi.org/10.5281/zenodo.25734612) |
 | — | **Two More Points Each Time, Still One Island: Stationary Points of Ellipsoids in Every Dimension, and the Shapes with the Most of Them**<br>二つずつ増えても、島は一つ。二次元以上のすべての次元の楕円体で停留点を決める。半軸の長さがすべて違うとき、最大で 2d − 1 個 | Proof by hand, for all ellipsoids in every dimension d ≥ 2, with −log cos θ. **Bodies other than ellipsoids are not treated** / d ≥ 2 のすべての次元の楕円体について手の証明。楕円体のほかの形は扱わない | 2026-12-30 | [10.5281/zenodo.25767533](https://doi.org/10.5281/zenodo.25767533) |
 | — | **The Way Back to the Ball: Once a Pair of Stationary Points of an Ellipsoid Vanishes, It Never Returns**<br>球への帰り道。楕円体の停留点の対は、一度消えたら、もう戻らない。体積を保って球へ戻る道に沿って、対の一生を追う | Proof by hand, with −log cos θ, for the gradient rule stated in the paper; d ≥ 3 for the main theorem. **For other rules of returning to the ball a pair may come back** / 論文で定めた規則についての手の証明（主定理は d ≥ 3）。戻し方の規則を替えると、対が戻ることがある | 2026-12-30 | [10.5281/zenodo.25768527](https://doi.org/10.5281/zenodo.25768527) |
+| — | **Squeeze It, and They Come In from Outside: A Pair of Stationary Points of an Ellipsoid Comes from Infinity, Passes through the Surface, and Vanishes at the Centre**<br>潰すと、外から中に入ってくる。楕円体の停留点の対は、無限の遠くから来て、表面を通り、中心で消える。点を楕円体の外へ出して測る | Proof by hand in three dimensions, with −log cos θ extended to the outside by two conventions. **The proof for four and more dimensions is not in the paper; for nine and more it has not been checked independently** / 二つの約束で外へ広げた −log cos θ についての、三次元の手の証明。四次元以上の証明は載せておらず、九次元以上には独立な確認がまだない | 2026-12-30 | [10.5281/zenodo.25772763](https://doi.org/10.5281/zenodo.25772763) |
 
 ## GeoEnclosure: methodology and software / 方法論とソフト
 
@@ -98,7 +99,7 @@ Series: 1 coorbital satellites · 2 structural mechanics · 3 chemical engineeri
 |---|---|
 | [GeoEnclosure](https://github.com/cotaxxxx/GeoEnclosure) | **Current.** Methodology, standard, audit reader, software source, worked examples / 方法論、基準、監査の道具、ソフト、実例 |
 | [experimental-mathematics-ai-collaboration](https://github.com/cotaxxxx/experimental-mathematics-ai-collaboration) | **Current.** Process records, including failures and corrections / 失敗と訂正を含む工程の記録 |
-| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Papers II, III and IV) and the four unnumbered papers / 三軸楕円体（論文 II〜IV）と、番号のない四本の論文 |
+| [bg-triaxial-family](https://github.com/cotaxxxx/bg-triaxial-family) | **Current.** Triaxial ellipsoids (Papers II, III and IV) and the five unnumbered papers / 三軸楕円体（論文 II〜IV）と、番号のない五本の論文 |
 | [bg-spheroid-family](https://github.com/cotaxxxx/bg-spheroid-family) | Spheroids, assembly for Paper I / 回転楕円体（論文 I の組み立て） |
 | [bg-prolate-spheroid](https://github.com/cotaxxxx/bg-prolate-spheroid), [bg-oblate-spheroid](https://github.com/cotaxxxx/bg-oblate-spheroid) | Earlier research materials on the prolate and oblate cases / 長球と扁球の、それ以前の研究資料 |
 | [basepoint-geometry](https://github.com/cotaxxxx/basepoint-geometry) | Earlier framework and records of basepoint geometry / 基点幾何の枠組みと、それ以前の記録 |
