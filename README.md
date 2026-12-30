@@ -5,7 +5,7 @@
 **DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
 
 - Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
-- Last updated / 最終更新：2026-12-30 · 40 records
+- Last updated / 最終更新：2026-12-30 · 41 records
 - Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
 - Dates are those shown on Zenodo / 日付は Zenodo の表示
 
@@ -26,6 +26,7 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 |---|---|
 | **Computer-assisted proof** | Written as a proof that uses computation. Scope and assumptions are those stated in the paper. / 計算を使う証明として書いたもの。範囲と前提は論文に書いたとおり |
 | **Proof by hand** | Written as a proof without computer assistance. Computation is used only for figures and approximate values. / 計算機を使わない証明として書いたもの。計算は図と目安の値だけに使う |
+| **Numerical computation** | Computed in ordinary floating point, without interval enclosure. Not a proof. / 区間で囲まない、ふつうの浮動小数の計算。証明ではない |
 | **DIAGNOSTIC_ONLY** | A diagnosis by interval arithmetic. The computation is not claimed as a mathematical proof. / 区間演算による診断。計算の結果を数学の証明とは主張しない |
 
 ## Papers / 論文
@@ -41,6 +42,12 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | — | **Two More Points Each Time, Still One Island: Stationary Points of Ellipsoids in Every Dimension, and the Shapes with the Most of Them**<br>二つずつ増えても、島は一つ。二次元以上のすべての次元の楕円体で停留点を決める。半軸の長さがすべて違うとき、最大で 2d − 1 個 | Proof by hand, for all ellipsoids in every dimension d ≥ 2, with −log cos θ. **Bodies other than ellipsoids are not treated** / d ≥ 2 のすべての次元の楕円体について手の証明。楕円体のほかの形は扱わない | 2026-12-30 | [10.5281/zenodo.25767533](https://doi.org/10.5281/zenodo.25767533) |
 | — | **The Way Back to the Ball: Once a Pair of Stationary Points of an Ellipsoid Vanishes, It Never Returns**<br>球への帰り道。楕円体の停留点の対は、一度消えたら、もう戻らない。体積を保って球へ戻る道に沿って、対の一生を追う | Proof by hand, with −log cos θ, for the gradient rule stated in the paper; d ≥ 3 for the main theorem. **For other rules of returning to the ball a pair may come back** / 論文で定めた規則についての手の証明（主定理は d ≥ 3）。戻し方の規則を替えると、対が戻ることがある | 2026-12-30 | [10.5281/zenodo.25768527](https://doi.org/10.5281/zenodo.25768527) |
 | — | **Squeeze It, and They Come In from Outside: A Pair of Stationary Points of an Ellipsoid Comes from Infinity, Passes through the Surface, and Vanishes at the Centre**<br>潰すと、外から中に入ってくる。楕円体の停留点の対は、無限の遠くから来て、表面を通り、中心で消える。点を楕円体の外へ出して測る | Proof by hand in three dimensions, with −log cos θ extended to the outside by two conventions. **The proof for four and more dimensions is not in the paper; for nine and more it has not been checked independently** / 二つの約束で外へ広げた −log cos θ についての、三次元の手の証明。四次元以上の証明は載せておらず、九次元以上には独立な確認がまだない | 2026-12-30 | [10.5281/zenodo.25772763](https://doi.org/10.5281/zenodo.25772763) |
+
+## Research notes / 研究ノート
+
+| No. | Title / 内容 | Status | Date | DOI |
+|---|---|---|---|---|
+| 01 | **With Gravity, Balance Points Do Not Stop at a Smooth Boundary. Research Note 01: How the Balance Points of Gravity and Spin Pass through the Surface when the Shape Changes**<br>重力では、なめらかな境界で止まらない。回る物体を体積を保って潰し、伸ばしたとき、重力と遠心力のつり合う所が表面をどう通るかを計算で調べる | Numerical computation, for the shapes, densities and rates of spin stated in the note. **Proofs are left to specialists** / ノートに書いた形、密度、自転についての計算。証明は専門家にゆだねる | 2026-12-30 | [10.5281/zenodo.25774384](https://doi.org/10.5281/zenodo.25774384) |
 
 ## GeoEnclosure: methodology and software / 方法論とソフト
 
