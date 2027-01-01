@@ -5,7 +5,7 @@
 **DAYBREAK project** は、古田勝士の数学研究全体の名前です。ここは、その公開済みの記録の目録です。題名、日付、DOI、証拠の格、元の記録の場所だけを載せます。論文や証拠の写しは置きません。この目録と公開した記録が食い違うときは、公開した記録が正しいものとします。
 
 - Author / 著者：Katsushi Furuta（古田 勝士）, DAYBREAK (independent research) · ORCID [0009-0005-3129-8043](https://orcid.org/0009-0005-3129-8043)
-- Last updated / 最終更新：2027-01-01 · 43 records
+- Last updated / 最終更新：2027-01-01 · 44 records
 - Names / 名前：**DAYBREAK project** = the research as a whole / 研究全体；**GeoEnclosure** = its methodology and software / その方法論とソフト。The published records give the affiliation as "DAYBREAK" / 公開済みの記録の所属の表示は「DAYBREAK」
 - Dates are those shown on Zenodo / 日付は Zenodo の表示
 
@@ -50,6 +50,7 @@ None of these records has been peer reviewed. / どの記録も査読を受け�
 | No. | Title / 内容 | Status | Date | DOI |
 |---|---|---|---|---|
 | 01 | **With Gravity, Balance Points Do Not Stop at a Smooth Boundary. Research Note 01: How the Balance Points of Gravity and Spin Pass through the Surface when the Shape Changes**<br>重力では、なめらかな境界で止まらない。回る物体を体積を保って潰し、伸ばしたとき、重力と遠心力のつり合う所が表面をどう通るかを計算で調べる | Numerical computation, for the shapes, densities and rates of spin stated in the note. **Proofs are left to specialists** / ノートに書いた形、密度、自転についての計算。証明は専門家にゆだねる | 2026-12-30 | [10.5281/zenodo.25774384](https://doi.org/10.5281/zenodo.25774384) |
+| 02 | **If There Is a Path, Where Do They Come From? How Stationary Points That Come from Infinity to a Squeezed Ball Look from Its Center**<br>軌跡があるなら、どこから来ているのか？ 無限の遠くから来る停留点の対を、潰されていく球の中心から光で眺めると、どう見えるか | Proof by hand, with −log cos θ; Theorem 4 is computer-assisted (interval arithmetic). **Curved space, boxes and the direction of time are left as open questions** / −log cos θ についての手の証明。定理4は区間演算を使う証明。曲がった空間、箱、時間の向きは、開いた問いのまま。本文は英語のみ | 2027-01-01 | [10.5281/zenodo.25856722](https://doi.org/10.5281/zenodo.25856722) |
 
 ## GeoEnclosure: methodology and software / 方法論とソフト
 
